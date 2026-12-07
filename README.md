@@ -1,4 +1,3 @@
-
 ## `harmin_vekariya`
 <p align="center">
   <a href="https://github.com/harminvp00">
@@ -13,9 +12,6 @@
   <a href="https://www.instagram.com/harminv00/">
     <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
-  <a href="https://github.com/harminvp00">
-    <img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
 </p>
 
 ## `~/harmin`
@@ -26,9 +22,11 @@
 </p>
 
 
-**Educations**
-- **2022 - 2025**: Government Polytechnic Gandhinagar (Computer Engineering)
-- **2025 - Present**: Government Engineering College, Palanpur (Computer Engineering)
+### **Educations**
+#### **Sept 2022 - May 2025**
+    Government Polytechnic Gandhinagar (Computer Engineering)
+#### **July 2025 - Present**
+    Government Engineering College, Palanpur (Computer Engineering)
 
 ## `~/stack`
 <table>
@@ -97,7 +95,6 @@
 
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
   <img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white"/>
   <img src="https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim&logoColor=white"/>
@@ -108,14 +105,9 @@
 </table>
 
 ## `~/github`
-
 <p align="left">
 <img
     src="https://streak-stats.demolab.com/?user=harminvp00&theme=dark&hide_border=true&card_width=650&card_height=220"
     alt="GitHub Statistics"
   />
-</p>
-
-<p align="center">
-  <code>while(alive) { learn(); build(); repeat(); }</code>
 </p>
